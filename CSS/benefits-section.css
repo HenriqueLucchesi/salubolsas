@@ -1,0 +1,794 @@
+/* ==================== SEÇÃO DIFERENCIAIS - VERSÃO PREMIUM ==================== */
+
+.benefits-section {
+  padding: 7rem 0;
+  background: linear-gradient(180deg, #f0f8f0 0%, #ffffff 50%, #f8fcf8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elementos decorativos de fundo - Mais elaborados */
+.benefits-section::before {
+  content: '';
+  position: absolute;
+  top: -250px;
+  right: -250px;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(164, 196, 164, 0.12) 0%, rgba(138, 176, 138, 0.05) 50%, transparent 70%);
+  border-radius: 50%;
+  animation: float-decoration 20s ease-in-out infinite;
+  filter: blur(60px);
+}
+
+.benefits-section::after {
+  content: '';
+  position: absolute;
+  bottom: -200px;
+  left: -200px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(164, 196, 164, 0.15) 0%, rgba(138, 176, 138, 0.08) 50%, transparent 70%);
+  border-radius: 50%;
+  animation: float-decoration 18s ease-in-out infinite reverse;
+  filter: blur(50px);
+}
+
+/* Padrão decorativo adicional */
+.benefits-section .container::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 90%;
+  background: radial-gradient(circle at center, transparent 0%, rgba(164, 196, 164, 0.03) 100%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@keyframes float-decoration {
+  0%, 100% { 
+    transform: translate(0, 0) scale(1) rotate(0deg); 
+  }
+  33% { 
+    transform: translate(40px, -40px) scale(1.1) rotate(120deg); 
+  }
+  66% { 
+    transform: translate(-30px, 30px) scale(0.95) rotate(240deg); 
+  }
+}
+
+/* Header - Melhorado */
+.benefits-header {
+  text-align: center;
+  margin-bottom: 5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.benefits-label {
+  display: inline-block;
+  padding: 0.7rem 2rem;
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.2) 0%, rgba(164, 196, 164, 0.1) 100%);
+  border-radius: 50px;
+  color: #7a9f7a;
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  border: 2px solid rgba(164, 196, 164, 0.3);
+  box-shadow: 0 4px 15px rgba(164, 196, 164, 0.2);
+  animation: fade-in-down 0.8s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.benefits-label::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shine-label 3s ease-in-out infinite;
+}
+
+@keyframes shine-label {
+  0%, 100% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  50% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #a4c4a4, transparent);
+  border-radius: 10px;
+}
+
+.section-subtitle {
+  font-size: 1.3rem;
+  color: #666;
+  max-width: 700px;
+  margin: 2rem auto 0;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* Grid de Benefícios - Aprimorado */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 3rem;
+  margin-bottom: 6rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Card de Benefício - Premium */
+.benefit-card {
+  background: white;
+  border-radius: 30px;
+  padding: 3rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.08);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid rgba(164, 196, 164, 0.1);
+}
+
+/* Gradiente de fundo sutil */
+.benefit-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #a4c4a4, #8ab08a, #a4c4a4);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.benefit-card:hover::after {
+  opacity: 1;
+}
+
+/* Efeito de brilho deslizante */
+.benefit-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent 30%, rgba(164, 196, 164, 0.15) 50%, transparent 70%);
+  transform: rotate(45deg);
+  transition: all 0.8s ease;
+  opacity: 0;
+}
+
+.benefit-card:hover::before {
+  opacity: 1;
+  animation: shine-card 2s ease-in-out infinite;
+}
+
+@keyframes shine-card {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+.benefit-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 25px 80px rgba(164, 196, 164, 0.25);
+  border-color: rgba(164, 196, 164, 0.4);
+}
+
+/* Icon Wrapper - Mais Sofisticado */
+.benefit-icon-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2.5rem;
+}
+
+.benefit-icon {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 50%, #7a9f7a 100%);
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  box-shadow: 0 15px 40px rgba(164, 196, 164, 0.4);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+}
+
+/* Borda animada do ícone */
+.benefit-icon::before {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #a4c4a4, #8ab08a, #a4c4a4, #8ab08a);
+  background-size: 300% 300%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: gradient-rotate 4s ease infinite;
+  z-index: -1;
+}
+
+@keyframes gradient-rotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.benefit-card:hover .benefit-icon::before {
+  opacity: 0.7;
+}
+
+.benefit-card:hover .benefit-icon {
+  transform: scale(1.15) rotate(8deg);
+  box-shadow: 0 20px 50px rgba(164, 196, 164, 0.5);
+}
+
+/* Efeito de brilho intenso no ícone */
+.benefit-icon::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 25px;
+  background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.benefit-card:hover .benefit-icon::after {
+  opacity: 1;
+  animation: shine-icon-intense 2s ease-in-out infinite;
+}
+
+@keyframes shine-icon-intense {
+  0%, 100% { transform: translateX(-150%) rotate(45deg); }
+  50% { transform: translateX(150%) rotate(45deg); }
+}
+
+/* Número do Card - Mais Elegante */
+.benefit-number {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, white 0%, #f8f9fa 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: #a4c4a4;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  border: 3px solid #a4c4a4;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.benefit-card:hover .benefit-number {
+  transform: scale(1.2) rotate(360deg);
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 100%);
+  color: white;
+  box-shadow: 0 10px 30px rgba(164, 196, 164, 0.5);
+}
+
+/* Textos do Card - Refinados */
+.benefit-card h3 {
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin-bottom: 1.3rem;
+  transition: all 0.3s ease;
+  line-height: 1.3;
+}
+
+.benefit-card:hover h3 {
+  color: #7a9f7a;
+  transform: translateX(5px);
+}
+
+.benefit-card p {
+  color: #555;
+  line-height: 2;
+  font-size: 1.08rem;
+  margin-bottom: 2rem;
+  transition: color 0.3s ease;
+}
+
+.benefit-card:hover p {
+  color: #444;
+}
+
+/* Badge - Muito mais elegante */
+.benefit-badge {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.12) 0%, rgba(164, 196, 164, 0.08) 100%);
+  border-radius: 50px;
+  color: #7a9f7a;
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: 2px solid rgba(164, 196, 164, 0.25);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.benefit-badge::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.benefit-card:hover .benefit-badge {
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 100%);
+  color: white;
+  border-color: transparent;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(164, 196, 164, 0.4);
+}
+
+.benefit-card:hover .benefit-badge::before {
+  left: 100%;
+}
+
+/* ==================== ESTATÍSTICAS - REDESENHADAS ==================== */
+
+.benefits-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.stat-box {
+  background: linear-gradient(135deg, white 0%, #fafcfa 100%);
+  border-radius: 25px;
+  padding: 2.5rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid rgba(164, 196, 164, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efeito de linha superior */
+.stat-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #a4c4a4, #8ab08a, #a4c4a4);
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: gradient-slide 3s ease infinite;
+}
+
+@keyframes gradient-slide {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.stat-box:hover::before {
+  opacity: 1;
+}
+
+.stat-box:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 60px rgba(164, 196, 164, 0.3);
+  border-color: rgba(164, 196, 164, 0.4);
+}
+
+.stat-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.15) 0%, rgba(164, 196, 164, 0.08) 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a4c4a4;
+  font-size: 2.3rem;
+  flex-shrink: 0;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.stat-icon::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, transparent, rgba(164, 196, 164, 0.3), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.stat-box:hover .stat-icon {
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 100%);
+  color: white;
+  transform: scale(1.15) rotate(10deg);
+  box-shadow: 0 10px 30px rgba(164, 196, 164, 0.4);
+}
+
+.stat-box:hover .stat-icon::before {
+  opacity: 1;
+  animation: shine-stat 1.5s ease-in-out infinite;
+}
+
+@keyframes shine-stat {
+  0%, 100% { transform: translateX(-100%) rotate(45deg); }
+  50% { transform: translateX(100%) rotate(45deg); }
+}
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 340;
+  background: linear-gradient(135deg, #a4c4a4 0%, #7a9f7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover .stat-value {
+  transform: scale(1.1);
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== CTA FINAL - PREMIUM ==================== */
+
+.benefits-cta {
+  text-align: center;
+  padding: 5rem 4rem;
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 50%, #7a9f7a 100%);
+  border-radius: 40px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 70px rgba(164, 196, 164, 0.4);
+  z-index: 2;
+}
+
+/* Padrões decorativos múltiplos */
+.benefits-cta::before {
+  content: '';
+  position: absolute;
+  top: -60%;
+  right: -15%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float-cta 8s ease-in-out infinite;
+}
+
+.benefits-cta::after {
+  content: '';
+  position: absolute;
+  bottom: -50%;
+  left: -10%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float-cta 10s ease-in-out infinite reverse;
+}
+
+@keyframes float-cta {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -30px) scale(1.1); }
+}
+
+.benefits-cta h3 {
+  font-size: 2.8rem;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 1.2rem;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  line-height: 1.3;
+}
+
+.benefits-cta p {
+  font-size: 1.3rem;
+  color: white;
+  opacity: 0.95;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.benefits-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.5rem 4rem;
+  background: white;
+  color: #a4c4a4;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 300;
+  font-size: 1.25rem;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  border: 3px solid transparent;
+}
+
+.benefits-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.2), rgba(138, 176, 138, 0.15));
+  transform: translate(-50%, -50%);
+  transition: width 0.7s ease, height 0.7s ease;
+}
+
+.benefits-button:hover::before {
+  width: 500px;
+  height: 500px;
+}
+
+.benefits-button:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  color: #7a9f7a;
+  border-color: rgba(164, 196, 164, 0.3);
+}
+
+.benefits-button i {
+  font-size: 1.5rem;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.benefits-button:hover i {
+  transform: translateX(8px) scale(1.2);
+}
+
+/* ==================== RESPONSIVO APRIMORADO ==================== */
+
+@media (max-width: 1200px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .benefits-section {
+    padding: 5rem 0;
+  }
+
+  .benefits-header {
+    margin-bottom: 4rem;
+  }
+
+  .benefits-grid {
+    gap: 2rem;
+  }
+
+  .benefits-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .benefits-cta {
+    padding: 4rem 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-section {
+    padding: 4rem 0;
+  }
+
+  .benefits-header {
+    margin-bottom: 3rem;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .benefit-card {
+    padding: 2.5rem 2rem;
+  }
+
+  .benefit-icon {
+    width: 85px;
+    height: 85px;
+    font-size: 2.5rem;
+  }
+
+  .benefit-number {
+    width: 45px;
+    height: 45px;
+    font-size: 1.1rem;
+  }
+
+  .benefit-card h3 {
+    font-size: 1.6rem;
+  }
+
+  .benefit-card p {
+    font-size: 1.05rem;
+  }
+
+  .benefits-stats {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .stat-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 2rem;
+  }
+
+  .stat-value {
+    font-size: 2.5rem;
+  }
+
+  .benefits-cta {
+    padding: 3.5rem 2rem;
+    border-radius: 30px;
+  }
+
+  .benefits-cta h3 {
+    font-size: 2.2rem;
+  }
+
+  .benefits-cta p {
+    font-size: 1.15rem;
+  }
+
+  .benefits-button {
+    padding: 1.3rem 3rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .benefits-section {
+    padding: 3rem 0;
+  }
+
+  .benefit-card {
+    padding: 2rem 1.8rem;
+  }
+
+  .benefit-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 2.2rem;
+  }
+
+  .benefit-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .benefit-card p {
+    font-size: 1rem;
+  }
+
+  .stat-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 1.8rem;
+  }
+
+  .stat-value {
+    font-size: 2.2rem;
+  }
+
+  .stat-label {
+    font-size: 0.9rem;
+  }
+
+  .benefits-cta {
+    padding: 3rem 1.5rem;
+  }
+
+  .benefits-cta h3 {
+    font-size: 1.9rem;
+  }
+
+  .benefits-cta p {
+    font-size: 1.05rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .benefits-button {
+    padding: 1.2rem 2.5rem;
+    font-size: 1.05rem;
+  }
+}

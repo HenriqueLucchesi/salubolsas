@@ -1,0 +1,396 @@
+/* ==================== COMO CUIDAR DA SUA BOLSA - VERSÃO PREMIUM ====================*/
+.care-section {
+  padding: 6rem 0;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fcf8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decoração de fundo */
+.care-section::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(164, 196, 164, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 8s ease-in-out infinite;
+}
+
+.care-section::after {
+  content: '';
+  position: absolute;
+  bottom: -150px;
+  left: -150px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(164, 196, 164, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 10s ease-in-out infinite reverse;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px,3fr));
+  gap: 2.5rem;
+  margin-top: 4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.care-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(164, 196, 164, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efeito de brilho ao passar mouse */
+.care-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(164, 196, 164, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.care-card:hover::before {
+  opacity: 1;
+}
+
+.care-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(164, 196, 164, 0.25);
+  border-color: rgba(164, 196, 164, 0.3);
+}
+
+.care-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2.2rem;
+  margin-bottom: 1.8rem;
+  position: relative;
+  box-shadow: 0 8px 25px rgba(164, 196, 164, 0.3);
+  transition: all 0.4s ease;
+}
+
+/* Efeito de rotação suave no ícone */
+.care-card:hover .care-icon {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 12px 35px rgba(164, 196, 164, 0.4);
+}
+
+.care-icon::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.care-card:hover .care-icon::after {
+  opacity: 1;
+  animation: shine 1.5s ease-in-out infinite;
+}
+
+@keyframes shine {
+  0%, 100% { transform: translateX(-100%) rotate(45deg); }
+  50% { transform: translateX(100%) rotate(45deg); }
+}
+
+.care-card h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.care-card p {
+  color: #666;
+  line-height: 1.9;
+  margin-bottom: 1.8rem;
+  font-size: 1.05rem;
+  position: relative;
+  z-index: 1;
+}
+
+.care-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.3rem;
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.08) 0%, rgba(164, 196, 164, 0.05) 100%);
+  border-radius: 16px;
+  border-left: 4px solid #a4c4a4;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.care-card:hover .care-tip {
+  background: linear-gradient(135deg, rgba(164, 196, 164, 0.12) 0%, rgba(164, 196, 164, 0.08) 100%);
+  transform: translateX(5px);
+}
+
+.care-tip i {
+  color: #a4c4a4;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+  animation: pulse-subtle 2s ease-in-out infinite;
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.care-tip span {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.care-cta {
+  margin-top: 5rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.care-cta-content {
+  background: linear-gradient(135deg, #a4c4a4 0%, #8ab08a 100%);
+  border-radius: 30px;
+  padding: 4rem 3rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 50px rgba(164, 196, 164, 0.3);
+}
+
+/* Padrão decorativo no CTA */
+.care-cta-content::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.care-cta-content::after {
+  content: '';
+  position: absolute;
+  bottom: -40%;
+  left: -5%;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.care-cta-content h3 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.care-cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.95;
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.care-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 3rem;
+  background: white;
+  color: #a4c4a4;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.care-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(164, 196, 164, 0.1);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+
+.care-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.care-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  color: #8ab08a;
+}
+
+.care-button i {
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.care-button:hover i {
+  transform: scale(1.2);
+}
+
+/* ==================== ANIMAÇÃO FLOAT ====================*/
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* ==================== RESPONSIVO ====================*/
+@media (max-width: 992px) {
+  .care-section {
+    padding: 5rem 0;
+  }
+  
+  .care-grid {
+    gap: 2rem;
+  }
+  
+  .care-cta-content h3 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .care-section {
+    padding: 4rem 0;
+  }
+  
+  .care-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .care-card {
+    padding: 2rem;
+  }
+  
+  .care-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 2rem;
+  }
+  
+  .care-card h3 {
+    font-size: 1.4rem;
+  }
+  
+  .care-card p {
+    font-size: 1rem;
+  }
+  
+  .care-cta-content {
+    padding: 3rem 2rem;
+  }
+  
+  .care-cta-content h3 {
+    font-size: 1.8rem;
+  }
+  
+  .care-cta-content p {
+    font-size: 1.05rem;
+  }
+  
+  .care-button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .care-section {
+    padding: 3rem 0;
+  }
+  
+  .care-card {
+    padding: 1.8rem;
+  }
+  
+  .care-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 1.8rem;
+  }
+  
+  .care-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .care-tip {
+    padding: 1rem;
+  }
+  
+  .care-cta-content {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .care-cta-content h3 {
+    font-size: 1.6rem;
+  }
+  
+  .care-cta-content p {
+    font-size: 1rem;
+  }
+  
+  .care-button {
+    padding: 0.9rem 1.8rem;
+    font-size: 0.95rem;
+  }
+}

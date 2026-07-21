@@ -3,309 +3,900 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Salu Bolsas</title>
-
+  <meta name="description" content="Salu Bolsas - Bolsas artesanais exclusivas feitas com amor e dedicação. Descubra nossa coleção única.">
+  <title>Salu Bolsas - Bolsas Artesanais Exclusivas</title>
+  
   <!-- Bootstrap CSS e ícones -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" />
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="CSS/style-enhanced.css" />
+  <link rel="stylesheet" href="CSS/style-improvements.css" />
+  <link rel="stylesheet" href="CSS/responsive.css" />
+  <link rel="stylesheet" href="CSS/categories-sections.css" />
+  <link rel="stylesheet" href="CSS/benefits-section.css" />
+  <link rel="stylesheet" href="CSS/carousel-progress.css">
+
   <link rel="shortcut icon" href="img/icon/logodatia.ico">
 </head>
 <body>
 
- <!-- Topo fixo -->
-  <section id="inicio">
-    <div class="top-bar">
-      <nav class="container d-flex justify-content-between align-items-center">
-        <div class="logo d-flex align-items-center">
-          <h1 class="display-6 mb-0">
-            <i class="bi bi-handbag"></i> Salu Bolsas</h1>
-         <span class="text-muted ms-2">Bolsas Artesanais</span>
-  
-       </div>
-       <ul class="nav">
-          <li class="nav-item">
+    <!-- Script -->
+    <script src="JS/main.js"></script>
+    <script src="JS/advanced-features.js"></script>
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar-custom">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center w-100">
+        <a href="#inicio" class="navbar-brand">
+          <i class="bi bi-handbag"></i>
+          <span>Salu Bolsas</span>
+        </a>
+
+        <ul class="nav-menu">
+
+          <li>
             <a class="nav-link" href="#inicio">Início</a>
           </li>
-          <li class="nav-item">
+
+          <li>
             <a class="nav-link" href="#galeria">Galeria</a>
           </li>
-          <li class="nav-item">
+
+          <li>
+            <a class="nav-link" href="#sobre">Sobre</a>
+          </li>
+
+          <li>
+            <a class="nav-link" href="#cuidados">Cuidados</a>
+          </li>
+
+          <li>
             <a class="nav-link" href="#contato">Contato</a>
           </li>
+
         </ul>
-     </nav>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-content">
+          <img src="img/logo da tia/logotia.png" alt="Logo Salu Bolsas" class="hero-logo"/>
+          <h1>Bolsas Artesanais <span style="color:#8ab08a">Exclusivas</span></h1>
+          <p class="subtitle">Cada peça é única, feita à mão com amor e dedicação para você.</p>
+          <a href="#galeria" class="cta-button">
+            Ver Coleção <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
-    <div class="text-center mt-5">
-      <img src="img/logo da tia/logotia.png" alt="Logo Salu Bolsas" class="img-fluid mb-3" style="max-width: 200px;"/>
-      <div class="container text-center mt-5">
-        <h2 class="display-4">Bem-vindo à Salu Bolsas</h2>
-        <p class="lead">Explore nossa coleção de bolsas artesanais únicas.</p>
+  <!-- GALERIA -->
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <h2 class="section-title">Nossa Coleção</h2>
+      <p class="section-subtitle">Descubra nossas bolsas artesanais exclusivas</p>
+
+      <div class="carousels-grid">
+        
+        <!-- Carrossel 1 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Verona</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/2</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas1/bolsa1.jpg" alt="Bolsa Verona">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas1/bolsas1-2.jpg" alt="Bolsa Verona">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 2 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Coleção Europa</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/2</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas2/bolsas2.jpg" alt="Coleção Europa">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas2/bolsas2-2.jpg" alt="Coleção Europa">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 3 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Coleção Europa II</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/2</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas3/bolsas3.jpg" alt="Coleção Europa">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas3/bolsas3-2.jpg" alt="Coleção Europa">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 4 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Mamis</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/3</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas4/bolsas4.jpg" alt="Bolsa Mamis">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas4/bolsas4-2.jpg" alt="Bolsa Mamis">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas4/bolsas4-3.jpg" alt="Bolsa Mamis">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 5 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Verona Classic</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/3</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas5/bolsas5.jpg" alt="Bolsa Verona">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas5/bolsas5-2.jpg" alt="Bolsa Verona">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas5/bolsas5-3.jpg" alt="Bolsa Verona">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 6 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Verona Premium</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/3</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas6/bolsas6.jpg" alt="Bolsa Verona">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas6/bolsas6-2.jpg" alt="Bolsa Verona">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas6/bolsas6-3.jpg" alt="Bolsa Verona">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 7 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Gaby</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/4</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas7/bolsas7.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas7/bolsas7-2.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas7/bolsas7-3.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas7/bolsas7-4.jpg" alt="Bolsa Gaby">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 8 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Sam</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/4</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas8/bolsas8.jpg" alt="Bolsa Sam">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas8/bolsas8-2.jpg" alt="Bolsa Sam">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas8/bolsas8-3.jpg" alt="Bolsa Sam">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas8/bolsas8-4.jpg" alt="Bolsa Sam">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 9 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Gaby Luxe</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/4</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas9/bolsas9.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas9/bolsas9-2.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas9/bolsas9-3.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas9/bolsas9-4.jpg" alt="Bolsa Gaby">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 10 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Chloe</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/5</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas10/bolsas10.jpg" alt="Bolsa Chloe">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas10/bolsas10-2.jpg" alt="Bolsa Chloe">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas10/bolsas10-3.jpg" alt="Bolsa Chloe">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas10/bolsas10-4.jpg" alt="Bolsa Chloe">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas10/bolsas10-5.jpg" alt="Bolsa Chloe">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 11 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Sabrina</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/5</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas11/bolsas11.jpg" alt="Bolsa Sabrina">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas11/bolsas11-2.jpg" alt="Bolsa Sabrina">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas11/bolsas11-3.jpg" alt="Bolsa Sabrina">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas11/bolsas11-4.jpg" alt="Bolsa Sabrina">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas11/bolsas11-5.jpg" alt="Bolsa Sabrina">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
+        <!-- Carrossel 12 -->
+        <div class="carousel-card">
+          <div class="carousel-header">
+            <h3>Bolsa Gaby Collection</h3>
+          </div>
+          <div class="carousel-wrapper">
+            <div class="page-counter">1/5</div>
+            <button class="carousel-btn prev">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="carousel-slides">
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas12/bolsas12.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas12/bolsas12-2.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas12/bolsas12-3.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas12/bolsas12-4.jpg" alt="Bolsa Gaby">
+              </div>
+              <div class="carousel-slide">
+                <img src="img/bolsa/bolsas12/bolsas12-5.jpg" alt="Bolsa Gaby">
+              </div>
+            </div>
+            <button class="carousel-btn next">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+        </div>
+
       </div>
     </div>
-  </header>
+  </section>
 
-  <!-- GALERIA -->
-  <section id="galeria" class="container my-5">
-    <div class="text-center mb-4">
-      <h1 class="display-4" style="margin-top: -15px;">Galeria de Bolsas</h1>
-      <p class="lead" style="padding: 1px;">Descubra nossas bolsas artesanais exclusivas.</p>
-    </div>
+  <!-- SOBRE -->
+  <section id="sobre" class="about-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
 
-  <div class="carousels-grid">
-    
-       <!-- CARROSSÉIS -->
-    <!-- Carrossel 1 -->
-        <div class="carousel-container">
-          <h3 class="titulo-bolsa">Bolsa Verona</h3>
-          <div class="carousel">
-            <div class="page-counter">1/2</div>
-            <button class="prev">&#10094;</button>
-            <div class="slides">
-              <div class="slide"><img src="img/bolsa/bolsas1/bolsa1.jpg"></div>
-              <div class="slide"><img src="img/bolsa/bolsas1/bolsas1-2.jpg"></div>
+          <h2 class="section-title text-start">Sobre Nossas Bolsas</h2>
+
+          <p class="about-text">
+            Cada bolsa Salu é cuidadosamente confeccionada à mão com materiais selecionados de alta qualidade. 
+            Combinamos técnicas artesanais tradicionais com design contemporâneo para criar peças únicas que 
+            refletem personalidade e estilo.
+          </p>
+
+          <p class="about-text">
+            Nossa paixão está em cada ponto, cada detalhe, cada acabamento. Acreditamos que uma bolsa não é 
+            apenas um acessório, mas uma expressão de quem você é.
+          </p>
+
+          <div class="features">
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>100% Artesanal</span>
             </div>
 
-            <button class="next">&#10095;</button>
-            <div class="dots">
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Materiais Premium</span>
+            </div>
+            
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Peças Exclusivas</span>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO DIFERENCIAIS ==================== -->
+  <section class="benefits-section">
+    <div class="container">
+      <div class="benefits-header">
+        <span class="benefits-label">Nossos Diferenciais</span>
+        <h2 class="section-title">Por Que Escolher a Salu Bolsas?</h2>
+        <p class="section-subtitle">Cada detalhe pensado para oferecer qualidade e exclusividade</p>
+      </div>
+
+      <div class="benefits-grid">
+        
+        <!-- Benefício 1 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-hand-thumbs-up-fill"></i>
+            </div>
+            <div class="benefit-number">01</div>
+          </div>
+          <h3>100% Artesanal</h3>
+          <p>Cada bolsa é cuidadosamente confeccionada à mão, do início ao fim. Não usamos produção em massa - valorizamos o trabalho artesanal autêntico.</p>
+          <div class="benefit-badge">Exclusivo</div>
+        </div>
+
+        <!-- Benefício 2 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-gem"></i>
+            </div>
+            <div class="benefit-number">02</div>
+          </div>
+          <h3>Materiais Premium</h3>
+          <p>Selecionamos cuidadosamente cada material: tecidos nobres, forros de qualidade e ferragens resistentes que garantem durabilidade.</p>
+          <div class="benefit-badge">Qualidade</div>
+        </div>
+
+        <!-- Benefício 3 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-stars"></i>
+            </div>
+            <div class="benefit-number">03</div>
+          </div>
+          <h3>Peças Únicas</h3>
+          <p>Produção limitada e personalizada. Sua bolsa é especial e dificilmente outra pessoa terá uma igual. Você carrega exclusividade!</p>
+          <div class="benefit-badge">Único</div>
+        </div>
+
+        <!-- Benefício 4 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-heart-pulse-fill"></i>
+            </div>
+            <div class="benefit-number">04</div>
+          </div>
+          <h3>Feito com Amor</h3>
+          <p>Cada ponto é dado pensando em você. Colocamos carinho e dedicação em cada detalhe, porque sabemos o valor sentimental que uma bolsa pode ter.</p>
+          <div class="benefit-badge">Especial</div>
+        </div>
+
+        <!-- Benefício 5 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-shield-fill-check"></i>
+            </div>
+            <div class="benefit-number">05</div>
+          </div>
+          <h3>Durabilidade</h3>
+          <p>Costuras reforçadas, acabamento impecável e estrutura bem planejada. Nossas bolsas são feitas para durar e te acompanhar por anos.</p>
+          <div class="benefit-badge">Resistente</div>
+        </div>
+
+        <!-- Benefício 6 -->
+        <div class="benefit-card">
+          <div class="benefit-icon-wrapper">
+            <div class="benefit-icon">
+              <i class="bi bi-chat-heart-fill"></i>
+            </div>
+            <div class="benefit-number">06</div>
+          </div>
+          <h3>Atendimento Personalizado</h3>
+          <p>Estamos sempre disponíveis para tirar dúvidas, dar sugestões e acompanhar você desde a escolha até o recebimento da sua bolsa.</p>
+          <div class="benefit-badge">Dedicado</div>
+        </div>
+
+      </div>
+
+      <!-- Estatísticas -->
+      <div class="benefits-stats">
+        <div class="stat-box">
+          <div class="stat-icon">
+            <i class="bi bi-award-fill"></i>
+          </div>
+          <div class="stat-content">
+            <span class="stat-value">5+</span>
+            <span class="stat-label">Anos de Experiência</span>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-icon">
+            <i class="bi bi-people-fill"></i>
+          </div>
+          <div class="stat-content">
+            <span class="stat-value">500+</span>
+            <span class="stat-label">Clientes Satisfeitas</span>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-icon">
+            <i class="bi bi-bag-heart-fill"></i>
+          </div>
+          <div class="stat-content">
+            <span class="stat-value">1000+</span>
+            <span class="stat-label">Bolsas Produzidas</span>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat-icon">
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <div class="stat-content">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Satisfação Garantida</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="benefits-cta">
+        <h3>Pronta para ter uma bolsa exclusiva?</h3>
+        <p>Venha conhecer nossa coleção e encontre a bolsa perfeita para você!</p>
+        <a href="#galeria" class="benefits-button">
+          <span>Ver Coleção Completa</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMO CUIDAR DA SUA BOLSA -->
+  <section id="cuidados" class="care-section">
+    <div class="container">
+      <h2 class="section-title">Como Cuidar da Sua Bolsa</h2>
+      <p class="section-subtitle">Dicas essenciais para manter sua bolsa sempre linda e durável</p>
+      
+      <div class="care-grid">
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-droplet-fill"></i>
+          </div>
+          <h3>Proteção contra Água</h3>
+          <p>Evite exposição direta à chuva. Se molhar, seque com um pano macio e deixe secar naturalmente, longe de fontes de calor.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Use produtos impermeabilizantes específicos para o material</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-brightness-high-fill"></i>
+          </div>
+          <h3>Armazenamento Correto</h3>
+          <p>Guarde sua bolsa em local fresco, seco e arejado. Use enchimento (papel de seda) para manter o formato original.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Evite luz solar direta para preservar as cores</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-brush-fill"></i>
+          </div>
+          <h3>Limpeza Regular</h3>
+          <p>Limpe com pano macio levemente umedecido. Para manchas, use produtos específicos para o tipo de material da sua bolsa.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Teste qualquer produto em área discreta primeiro</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-shield-fill-check"></i>
+          </div>
+          <h3>Uso Consciente</h3>
+          <p>Evite sobrecarregar sua bolsa. O excesso de peso pode deformar as alças e comprometer a estrutura.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Alterne o uso entre diferentes bolsas</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-bandaid-fill"></i>
+          </div>
+          <h3>Reparos Profissionais</h3>
+          <p>Para reparos ou restaurações, procure profissionais especializados. Não tente consertos caseiros em peças delicadas.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Entre em contato conosco para indicações</span>
+          </div>
+        </div>
+
+        <div class="care-card">
+          <div class="care-icon">
+            <i class="bi bi-thermometer-half"></i>
+          </div>
+          <h3>Temperatura Ideal</h3>
+          <p>Mantenha longe de fontes de calor extremo ou frio intenso. Temperaturas extremas podem danificar o material.</p>
+          <div class="care-tip">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span>Não deixe no carro em dias muito quentes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="care-cta">
+        <div class="care-cta-content">
+          <h3>Precisa de Ajuda Específica?</h3>
+          <p>Nossa equipe está pronta para orientar você sobre os cuidados específicos da sua bolsa</p>
+          <a href="https://wa.me/5511975672406?text=Olá!%20Preciso%20de%20ajuda%20com%20cuidados%20da%20minha%20bolsa" class="care-button" target="_blank">
+            <i class="bi bi-whatsapp"></i>
+            <span>Fale Conosco</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA EMOCIONAL -->
+  <section class="story-section">
+    <div class="story-overlay"></div>
+    <div class="container">
+      <div class="story-content">
+        <span class="story-label">Nossa História</span>
+        <h2 class="story-title">Feito com Amor, <br>Carinho e Dedicação</h2>
+        
+        <div class="story-timeline">
+          <div class="story-item" data-aos="fade-up">
+            <div class="story-icon">
+              <i class="bi bi-heart-fill"></i>
+            </div>
+            <div class="story-text">
+              <h3>Uma Paixão que Nasceu</h3>
+              <p>Tudo começou com um sonho: criar bolsas únicas que contassem histórias. Cada ponto é dado com carinho, pensando em você que vai usar.</p>
+            </div>
+          </div>
+
+          <div class="story-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="story-icon">
+              <i class="bi bi-scissors"></i>
+            </div>
+            <div class="story-text">
+              <h3>Artesanato de Verdade</h3>
+              <p>Horas de trabalho manual, escolha cuidadosa de cada material, atenção aos mínimos detalhes. Não é só uma bolsa, é arte em forma de acessório.</p>
+            </div>
+          </div>
+
+          <div class="story-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="story-icon">
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <div class="story-text">
+              <h3>Para Você, Com Carinho</h3>
+              <p>Cada bolsa sai daqui como se fosse um presente. Porque sabemos que ela vai fazer parte dos seus momentos especiais.</p>
             </div>
           </div>
         </div>
 
-    <!-- Carrossel 2 -->
-     <div class="carousel-container">
-       <h3 class="titulo-bolsa">Coleção Bolsa Europa</h3>
-           <div class="carousel">
-        <div class="page-counter">1/2</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas2/bolsas2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas2/bolsas2-2.jpg"></div>
+        <div class="story-stats">
+          <div class="stat-item" data-aos="zoom-in">
+            <span class="stat-number" data-count="100">0</span>
+            <span class="stat-label">Bolsas Feitas</span>
+          </div>
+          <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+            <span class="stat-number" data-count="50">0</span>
+            <span class="stat-label">Clientes Felizes</span>
+          </div>
+          <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+            <span class="stat-number" data-count="1000">0</span>
+            <span class="stat-label">Horas de Dedicação</span>
+          </div>
         </div>
-        <button class="next">&#10095;</button>
-        <div class="dots">
-        </div>
-           </div>
-     </div>
 
-    <!-- Carrossel 3 -->
-     <div class="carousel-container">
-       <h3 class="titulo-bolsa">Coleção Bolsa Europa</h3>
-           <div class="carousel">
-        <div class="page-counter">1/2</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas3/bolsas3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas3/bolsas3-2.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots">
-        </div>
-         </div>
-     </div>
-
-  <!-- Carrossel 4 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Mamis</h3>
-      <div class="carousel">
-        <div class="page-counter">1/3</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas4/bolsas4.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas4/bolsas4-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas4/bolsas4-3.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots">
-        </div>
-       </div>
-   </div>
-
-        <!-- Carrossel 5 -->
-    <div class="carousel-container">
-      <h3 class="titulo-bolsa">Bolsa Verona</h3>
-      <div class="carousel">
-        <div class="page-counter">1/3</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas5/bolsas5.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas5/bolsas5-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas5/bolsas5-3.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots">
-        </div>
-        </div>
-    </div>
-
-  <!-- Carrossel 6 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Verona</h3>
-      <div class="carousel">
-        <div class="page-counter">1/3</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas6/bolsas6.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas6/bolsas6-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas6/bolsas6-3.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots">
-        </div>
-       </div>
-   </div>
-
-      <!-- Carrossel 7 -->
-       <div class="carousel-container">
-         <h3 class="titulo-bolsa">Bolsas Gaby</h3>
-             <div class="carousel">
-               <div class="page-counter">1/4</div>
-               <button class="prev">&#10094;</button>
-               <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas7/bolsas7.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas7/bolsas7-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas7/bolsas7-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas7/bolsas7-4.jpg"></div>
-               </div>
-               <button class="next">&#10095;</button>
-               <div class="dots">
-               </div>
-           </div>
-       </div>
-
-      <!-- Carrossel 8 -->
-       <div class="carousel-container">
-         <h3 class="titulo-bolsa">Bolsa Sam</h3>
-             <div class="carousel">
-               <div class="page-counter">1/4</div>
-               <button class="prev">&#10094;</button>
-               <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas8/bolsas8.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas8/bolsas8-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas8/bolsas8-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas8/bolsas8-4.jpg"></div>
-               </div>
-               <button class="next">&#10095;</button>
-               <div class="dots"></div>
-           </div>
-       </div>
-
-  <!-- Carrossel 9 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Gaby</h3>
-      <div class="carousel">
-        <div class="page-counter">1/4</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas9/bolsas9.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas9/bolsas9-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas9/bolsas9-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas9/bolsas9-4.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots"></div>
-       </div>
-   </div>
-
-  <!-- Carrossel 10 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Chloe</h3>
-      <div class="carousel">
-        <div class="page-counter">1/5</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas10/bolsas10.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas10/bolsas10-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas10/bolsas10-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas10/bolsas10-4.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas10/bolsas10-5.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots"></div>
-       </div>
-   </div>
-
-  <!-- Carrossel 11 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Sabrina</h3>
-      <div class="carousel">
-        <div class="page-counter">1/5</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas11/bolsas11.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas11/bolsas11-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas11/bolsas11-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas11/bolsas11-4.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas11/bolsas11-5.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots"></div>
-       </div>
-   </div>
-
-  <!-- Carrossel 12 -->
-   <div class="carousel-container">
-     <h3 class="titulo-bolsa">Bolsa Gaby</h3>
-      <div class="carousel">
-        <div class="page-counter">1/5</div>
-        <button class="prev">&#10094;</button>
-        <div class="slides">
-          <div class="slide"><img src="img/bolsa/bolsas12/bolsas12.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas12/bolsas12-2.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas12/bolsas12-3.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas12/bolsas12-4.jpg"></div>
-          <div class="slide"><img src="img/bolsa/bolsas12/bolsas12-5.jpg"></div>
-        </div>
-        <button class="next">&#10095;</button>
-        <div class="dots"></div>
-       </div>
-     </div>
-   </div>
-
-    <section class="text-center mt-5">
-      <h2>Sobre Nossas Bolsas</h2>
-      <p>Nossas bolsas são feitas à mão com materiais de alta qualidade, garantindo durabilidade e estilo. <br>Cada peça é única, refletindo a paixão e o cuidado que colocamos em cada detalhe.</br></p>
-</section>
-  </section>
-
-      <!-- Botão WhatsApp -->
-    <a href="https://wa.me/5511975672406" class="whatsapp-float" target="_blank">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp">
-    </a>
-  
-  <!-- FOOTER -->
-  <section id="contato">
-    <footer class="footer mt-5">
-      <div class="container text-center py-4">
-        <h4 class="mb-3"><i class="bi bi-handbag"></i>Salu Bolsas</h4>
-        <p class="mb-3">Bolsas artesanais feitas com amor e dedicação.</p>
-        <p class="mb-3">Entre em contato conosco para mais informações sobre nossas bolsas artesanais.</p>
-        <div class="social-links mb-3">
-            <div class="text-center">
-      <a href="https://wa.me/5511975672406" class="btn-img-whatsapp" target="_blank">
-        WhatsApp<i class="bi bi-whatsapp" style="margin-left: 8px;"></i>
-      </a>
-      <a href="https://www.instagram.com/salu.bolsas/" class="btn-img-instagram" target="_blank">
-        Instagram<i class="bi bi-instagram" style="margin-left: 8px;"></i>
-      </a>
-      <a href="https://www.facebook.com/share/198VsPRVZ3/" class="btn-img-facebook" target="_blank">Facebook <i class="bo bi-facebook"></i>
-      </a>
-    </div>
+        <div class="story-cta">
+          <a href="#contato" class="story-button">
+            <span>Faça Seu Pedido</span>
+            <i class="bi bi-arrow-right"></i>
           </a>
+          <p class="story-note">Cada bolsa é única, assim como você 💚</p>
         </div>
-        <p class="mb-0">Entre em contato conosco para mais informações.</p>
-        <p class="mb-0">&copy; 2025. Todos os direitos reservados.</p>
-        <p class="mb-0">Desenvolvido por Henrique Lucchesi Oliveira.</p>
       </div>
-    </footer>
+    </div>
   </section>
 
-  <!-- Scripts -->
-  <script 
-    src="script.js">
- </script>
+  <!-- CONTATO -->
+  <section id="contato" class="contact-section">
+    <div class="container text-center">
+      <h2 class="section-title">Entre em Contato</h2>
+      <p class="section-subtitle">Estamos prontos para atender você!</p>
+      
+      <div class="social-buttons">
+        <a href="https://wa.me/5511975672406" class="social-btn whatsapp" target="_blank">
+          <i class="bi bi-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a href="https://www.instagram.com/salu.bolsas/" class="social-btn instagram" target="_blank">
+          <i class="bi bi-instagram"></i>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.facebook.com/share/198VsPRVZ3/" class="social-btn facebook" target="_blank">
+          <i class="bi bi-facebook"></i>
+          <span>Facebook</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h4><i class="bi bi-handbag me-2"></i>Salu Bolsas</h4>
+          <p class="mt-3">Bolsas artesanais feitas com amor e dedicação.</p>
+        </div>
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5>Links Rápidos</h5>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#cuidados">Cuidados</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Redes Sociais</h5>
+          <div class="social-icons">
+            <a href="https://wa.me/5511975672406" target="_blank"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.instagram.com/salu.bolsas/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/share/198VsPRVZ3/" target="_blank"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="text-center">
+        <p class="mb-1">&copy; 2025 Salu Bolsas. Todos os direitos reservados.</p>
+        <p class="mb-0 small">Desenvolvido por Henrique Lucchesi Oliveira</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botões Flutuantes -->
+  <div class="floating-buttons">
+    <button class="share-float" aria-label="Compartilhar" id="shareFloatBtn">
+      <i class="bi bi-share-fill"></i>
+    </button>
+    <a href="https://wa.me/5511975672406" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Menu de Compartilhamento -->
+  <div class="share-menu" id="shareMenu">
+    <button class="share-menu-item" id="shareWhatsAppMenu">
+      <i class="bi bi-whatsapp"></i>
+      <span>WhatsApp</span>
+    </button>
+    <button class="share-menu-item" id="shareInstagramMenu">
+      <i class="bi bi-instagram"></i>
+      <span>Instagram</span>
+    </button>
+    <button class="share-menu-item" id="shareFacebookMenu">
+      <i class="bi bi-facebook"></i>
+      <span>Facebook</span>
+    </button>
+    <button class="share-menu-item" id="shareTwitterMenu">
+      <i class="bi bi-twitter"></i>
+      <span>Twitter</span>
+    </button>
+    <button class="share-menu-item" id="copyLinkMenu">
+      <i class="bi bi-link-45deg"></i>
+      <span>Copiar Link</span>
+    </button>
+  </div>
+
+  <!-- Notificação de Link Copiado -->
+  <div class="copy-notification-float" id="copyNotificationFloat">
+    <i class="bi bi-check-circle-fill"></i>
+    Link copiado!
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <button class="lightbox-prev"><i class="bi bi-chevron-left"></i></button>
+    <button class="lightbox-next"><i class="bi bi-chevron-right"></i></button>
+    <img src="" alt="">
+  </div>
 
 </body>
 </html>

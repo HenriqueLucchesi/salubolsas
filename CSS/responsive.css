@@ -1,0 +1,903 @@
+/* ==================== RESPONSIVIDADE COMPLETA SALU BOLSAS ==================== */
+/* ✅ Otimizado para TODOS os tamanhos de tela */
+
+/* ==================== DESKTOP MUITO GRANDE (1920px+) ==================== */
+@media (min-width: 1920px) {
+  .container {
+    max-width: 1600px;
+  }
+  
+  .section-title {
+    font-size: 4rem;
+  }
+  
+  .hero h1 {
+    font-size: 4.5rem;
+  }
+  
+  .carousels-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+}
+
+/* ==================== DESKTOP GRANDE (1400px - 1919px) ==================== */
+@media (min-width: 1400px) and (max-width: 1919px) {
+  .container {
+    max-width: 1320px;
+  }
+  
+  .carousels-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==================== DESKTOP PADRÃO (1200px - 1399px) ==================== */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .container {
+    max-width: 1140px;
+  }
+  
+  .carousels-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==================== TABLETS E LAPTOPS PEQUENOS (993px - 1199px) ==================== */
+@media (min-width: 993px) and (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+  
+  .carousels-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+
+/* ==================== TABLETS (768px - 992px) ==================== */
+@media (min-width: 768px) and (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+  
+  /* Navbar */
+  .navbar-custom {
+    padding: 1rem 0;
+  }
+  
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+  
+  .nav-menu {
+    gap: 1.5rem;
+    font-size: 0.95rem;
+  }
+  
+  /* Hero Section */
+  .hero {
+    padding: 4rem 0;
+    margin-top: 70px;
+  }
+  
+  .hero-logo {
+    max-width: 180px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+  
+  /* Gallery Grid */
+  .carousels-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  /* Benefits Section */
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .benefits-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Care Section */
+  .care-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  /* Story Section */
+  .story-section {
+    padding: 5rem 0;
+  }
+  
+  .story-title {
+    font-size: 2.5rem;
+  }
+  
+  .story-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .story-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==================== MOBILE GRANDE E TABLETS PEQUENOS (577px - 767px) ==================== */
+@media (min-width: 577px) and (max-width: 767px) {
+  .container {
+    max-width: 540px;
+    padding: 0 1.5rem;
+  }
+  
+  /* Navbar - Otimizada */
+  .navbar-custom {
+    padding: 0.9rem 0;
+  }
+  
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+  
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+  
+  /* Hero */
+  .hero {
+    padding: 3rem 0;
+    margin-top: 90px;
+  }
+  
+  .hero-logo {
+    max-width: 160px;
+  }
+  
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 1.05rem;
+  }
+  
+  /* Gallery - 1 coluna */
+  .carousels-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .section-title {
+    font-size: 1.9rem;
+  }
+  
+  /* Benefits - 1 coluna */
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .benefits-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  
+  /* Care - 1 coluna */
+  .care-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Story */
+  .story-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Social Buttons */
+  .social-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .social-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ==================== MOBILE GRANDE (481px - 576px) ==================== */
+@media (min-width: 481px) and (max-width: 576px) {
+  .container {
+    padding: 0 1.2rem;
+  }
+  
+  /* Navbar compacta */
+  .navbar-custom .d-flex {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .nav-menu {
+    gap: 0.8rem;
+    font-size: 0.85rem;
+  }
+  
+  /* Hero */
+  .hero {
+    padding: 2.5rem 0;
+  }
+  
+  .hero-logo {
+    max-width: 140px;
+  }
+  
+  .hero h1 {
+    font-size: 2rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 1rem;
+  }
+  
+  .cta-button {
+    padding: 0.9rem 2rem;
+    font-size: 0.95rem;
+  }
+  
+  /* Gallery */
+  .gallery-section {
+    padding: 2.5rem 0;
+  }
+  
+  .carousels-grid {
+    gap: 1.8rem;
+  }
+  
+  .section-title {
+    font-size: 1.7rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  /* Carousel Cards */
+  .carousel-header {
+    padding: 1.1rem;
+  }
+  
+  .carousel-header h3 {
+    font-size: 1.05rem;
+  }
+  
+  .carousel-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+  
+  /* Benefits */
+  .benefit-card {
+    padding: 2.2rem 1.8rem;
+  }
+  
+  .benefit-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 2.3rem;
+  }
+  
+  /* Story */
+  .story-section {
+    padding: 3.5rem 0;
+  }
+  
+  .story-title {
+    font-size: 1.9rem;
+  }
+  
+  .story-item {
+    padding: 1.3rem;
+  }
+  
+  /* Footer */
+  .footer {
+    padding: 2.2rem 0 1rem;
+  }
+}
+
+/* ==================== MOBILE PADRÃO (376px - 480px) ==================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  /* Navbar muito compacta */
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+  
+  .navbar-brand i {
+    font-size: 1.3rem;
+  }
+  
+  .nav-menu {
+    gap: 0.7rem;
+    font-size: 0.8rem;
+  }
+  
+  /* Hero compacto */
+  .hero {
+    padding: 2rem 0;
+  }
+  
+  .hero-logo {
+    max-width: 120px;
+  }
+  
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .cta-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Gallery compacta */
+  .gallery-section {
+    padding: 2rem 0;
+  }
+  
+  .carousels-grid {
+    gap: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  /* Carousel muito compacto */
+  .carousel-header {
+    padding: 1rem;
+  }
+  
+  .carousel-header h3 {
+    font-size: 1rem;
+  }
+  
+  .carousel-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+  
+  .carousel-btn.prev {
+    left: 8px;
+  }
+  
+  .carousel-btn.next {
+    right: 8px;
+  }
+  
+  .page-counter {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  
+  /* Benefits compactos */
+  .benefits-section {
+    padding: 3rem 0;
+  }
+  
+  .benefit-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .benefit-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 2.2rem;
+  }
+  
+  .benefit-card h3 {
+    font-size: 1.4rem;
+  }
+  
+  .benefit-card p {
+    font-size: 1rem;
+  }
+  
+  /* Care compacto */
+  .care-card {
+    padding: 1.8rem;
+  }
+  
+  .care-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 1.8rem;
+  }
+  
+  /* Story compacto */
+  .story-section {
+    padding: 3rem 0;
+  }
+  
+  .story-title {
+    font-size: 1.7rem;
+  }
+  
+  .story-item {
+    padding: 1.2rem;
+  }
+  
+  .story-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+  }
+  
+  .stat-number {
+    font-size: 2.2rem;
+  }
+  
+  /* Footer compacto */
+  .footer {
+    padding: 2rem 0 1rem;
+  }
+  
+  .footer h4 {
+    font-size: 1.1rem;
+  }
+  
+  /* Floating Buttons */
+  .floating-buttons {
+    bottom: 15px;
+    right: 15px;
+    gap: 10px;
+  }
+  
+  .whatsapp-float,
+  .share-float {
+    width: 55px;
+    height: 55px;
+    font-size: 1.6rem;
+  }
+  
+  /* Share Menu */
+  .share-menu {
+    right: 75px;
+    bottom: 15px;
+    padding: 0.8rem;
+  }
+  
+  .share-menu-item {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+  
+  /* Action Bar */
+  .action-bar-content {
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0 1rem;
+  }
+  
+  .action-btn {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+  }
+  
+  /* Order Button */
+  .order-button {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Zoom Icons */
+  .zoom-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.6rem;
+  }
+  
+  .zoom-hint {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+/* ==================== MOBILE PEQUENO (321px - 375px) ==================== */
+@media (min-width: 321px) and (max-width: 375px) {
+  .container {
+    padding: 0 0.8rem;
+  }
+  
+  /* Navbar mínima */
+  .navbar-brand {
+    font-size: 1rem;
+  }
+  
+  .navbar-brand i {
+    font-size: 1.2rem;
+  }
+  
+  .nav-menu {
+    gap: 0.6rem;
+    font-size: 0.75rem;
+  }
+  
+  /* Hero mínimo */
+  .hero {
+    padding: 1.8rem 0;
+  }
+  
+  .hero-logo {
+    max-width: 110px;
+  }
+  
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .cta-button {
+    padding: 0.75rem 1.3rem;
+    font-size: 0.85rem;
+  }
+  
+  /* Gallery mínima */
+  .gallery-section {
+    padding: 1.8rem 0;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .carousels-grid {
+    gap: 1.3rem;
+  }
+  
+  /* Carousel mínimo */
+  .carousel-header {
+    padding: 0.9rem;
+  }
+  
+  .carousel-header h3 {
+    font-size: 0.95rem;
+  }
+  
+  .carousel-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+  
+  /* Benefits mínimos */
+  .benefits-section {
+    padding: 2.5rem 0;
+  }
+  
+  .benefit-card {
+    padding: 1.8rem 1.3rem;
+  }
+  
+  .benefit-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 2rem;
+  }
+  
+  .benefit-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .benefit-card p {
+    font-size: 0.95rem;
+  }
+  
+  /* Story mínimo */
+  .story-title {
+    font-size: 1.5rem;
+  }
+  
+  .story-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+  
+  .story-text h3 {
+    font-size: 1.1rem;
+  }
+  
+  .story-text p {
+    font-size: 0.85rem;
+  }
+  
+  /* Floating Buttons */
+  .floating-buttons {
+    bottom: 12px;
+    right: 12px;
+  }
+  
+  .whatsapp-float,
+  .share-float {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+}
+
+/* ==================== MOBILE MUITO PEQUENO (280px - 320px) ==================== */
+@media (max-width: 320px) {
+  .container {
+    padding: 0 0.6rem;
+  }
+  
+  /* Navbar ultra compacta */
+  .navbar-brand {
+    font-size: 0.95rem;
+  }
+  
+  .navbar-brand i {
+    font-size: 1.1rem;
+  }
+  
+  .nav-menu {
+    gap: 0.5rem;
+    font-size: 0.7rem;
+  }
+  
+  /* Hero ultra compacto */
+  .hero {
+    padding: 1.5rem 0;
+  }
+  
+  .hero-logo {
+    max-width: 100px;
+  }
+  
+  .hero h1 {
+    font-size: 1.4rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .cta-button {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.8rem;
+  }
+  
+  /* Gallery ultra compacta */
+  .gallery-section {
+    padding: 1.5rem 0;
+  }
+  
+  .section-title {
+    font-size: 1.3rem;
+  }
+  
+  .section-subtitle {
+    font-size: 0.8rem;
+  }
+  
+  .carousels-grid {
+    gap: 1.2rem;
+  }
+  
+  /* Carousel ultra compacto */
+  .carousel-header {
+    padding: 0.8rem;
+  }
+  
+  .carousel-header h3 {
+    font-size: 0.9rem;
+  }
+  
+  .carousel-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 0.8rem;
+  }
+  
+  /* Benefits ultra compactos */
+  .benefit-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .benefit-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 1.8rem;
+  }
+  
+  .benefit-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .benefit-card p {
+    font-size: 0.9rem;
+  }
+  
+  /* Story ultra compacto */
+  .story-title {
+    font-size: 1.3rem;
+  }
+  
+  /* Footer ultra compacto */
+  .footer {
+    padding: 1.5rem 0 0.8rem;
+  }
+  
+  /* Floating Buttons */
+  .floating-buttons {
+    bottom: 10px;
+    right: 10px;
+  }
+  
+  .whatsapp-float,
+  .share-float {
+    width: 48px;
+    height: 48px;
+    font-size: 1.4rem;
+  }
+}
+
+/* ==================== LANDSCAPE MODE (altura pequena) ==================== */
+@media (max-height: 600px) and (orientation: landscape) {
+  .hero {
+    padding: 2rem 0;
+  }
+  
+  .story-section {
+    padding: 2.5rem 0;
+  }
+  
+  .contact-section,
+  .about-section,
+  .gallery-section {
+    padding: 2rem 0;
+  }
+  
+  .floating-buttons {
+    bottom: 10px;
+    right: 10px;
+  }
+  
+  .whatsapp-float,
+  .share-float {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+  
+  /* Navbar mais compacta em landscape */
+  .navbar-custom {
+    padding: 0.6rem 0;
+  }
+  
+  /* Reduzir margens verticais */
+  .section-title {
+    margin-bottom: 1rem;
+  }
+  
+  .story-timeline {
+    gap: 1.5rem;
+  }
+}
+
+/* ==================== MELHORIAS DE ACESSIBILIDADE EM MOBILE ==================== */
+@media (max-width: 768px) {
+  /* Aumentar área de toque */
+  a:focus,
+  button:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+  
+  .nav-link,
+  .carousel-btn,
+  .dot,
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  
+  /* Prevenir zoom indesejado em inputs */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+  
+  /* Scroll suave em mobile */
+  html {
+    scroll-padding-top: 120px;
+  }
+}
+
+/* ==================== OTIMIZAÇÕES DE PERFORMANCE ==================== */
+@media (max-width: 768px) {
+  /* Reduzir animações complexas em mobile */
+  .carousel-slide img {
+    transition: transform 0.3s ease;
+  }
+  
+  /* Otimizar imagens em mobile */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* ==================== SUPORTE A DISPOSITIVOS DOBRÁVEIS ==================== */
+@media (min-width: 768px) and (max-width: 992px) and (orientation: portrait) {
+  /* Tablets dobráveis em modo retrato */
+  .carousels-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==================== FIM ====================*/
